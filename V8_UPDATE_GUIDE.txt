@@ -1,0 +1,9 @@
+NAV’s Property Management — Contact Card Fix V8
+
+Upload ONLY these two files to the root of navs-property on GitHub:
+  contact.html
+  site.css
+
+The contact links are now centered and stay on one line. The requested explanatory sentence is removed. The current dark favicon is preserved.
+
+If your browser still shows the old layout, reload the Contact page with Ctrl+F5.
