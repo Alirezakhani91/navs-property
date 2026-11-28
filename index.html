@@ -17,6 +17,36 @@
   <link rel="stylesheet" href="navs-header-v4.css?v=1">
   <script defer src="navs-art.js?v=1"></script>
   <script defer src="navs-header-v4.js?v=1"></script>
+
+<style id="navs-minimal-right-menu-v5">
+@media (min-width: 1025px){
+  .nv{padding-top:0 !important;}
+  .nv-inner{display:flex !important; align-items:flex-start !important; gap:32px !important; padding:28px 42px 0 !important;}
+  .nv-brand{margin-right:auto !important; max-width:220px !important; flex:0 0 auto !important;}
+  .nv-brand img{width:150px !important; height:auto !important;}
+  .nv-brand__local{display:none !important;}
+  .nv-links{margin-left:auto !important; display:flex !important; align-items:center !important; justify-content:flex-end !important; gap:34px !important; flex-wrap:nowrap !important; padding-top:6px !important;}
+  .nv-link{display:inline-flex !important; align-items:center !important; justify-content:center !important; gap:0 !important; text-decoration:none !important; color:rgba(244,239,232,.95) !important; font-family:'Manrope','DM Sans',sans-serif !important; font-size:16px !important; line-height:1.2 !important; font-weight:500 !important; letter-spacing:0 !important; text-transform:none !important; position:relative !important; padding:4px 0 !important;}
+  .nv-link__number,.nv-preview__num{display:none !important;}
+  .nv-link__title{font-family:'Manrope','DM Sans',sans-serif !important; font-size:16px !important; line-height:1.2 !important; font-weight:500 !important; letter-spacing:0 !important;}
+  .nv-link::after{content:''; position:absolute; left:0; right:0; bottom:-8px; height:1px; background:linear-gradient(90deg, rgba(225,199,146,0), rgba(225,199,146,.88), rgba(225,199,146,0)); transform:scaleX(0); transform-origin:center; transition:transform .28s ease;}
+  .nv-link:hover::after,.nv-link:focus-visible::after{transform:scaleX(1);}
+  .nv-talk{margin-left:26px !important; display:flex !important; flex-direction:column !important; align-items:flex-end !important; text-align:right !important; gap:4px !important; padding-top:2px !important; color:rgba(244,239,232,.95) !important; text-decoration:none !important; flex:0 0 auto !important;}
+  .nv-talk__small{font-family:'Manrope','DM Sans',sans-serif !important; font-size:11px !important; letter-spacing:.16em !important; opacity:.72 !important;}
+  .nv-talk__line{display:inline-flex !important; align-items:center !important; gap:10px !important;}
+  .nv-talk__text{font-family:'Cormorant Garamond',serif !important; font-style:italic !important; font-weight:500 !important; font-size:26px !important; line-height:1 !important;}
+  .nv-talk__arrow{font-size:20px !important; color:#d9bf89 !important;}
+  .nv-toggle{display:none !important;}
+  .nv-preview{right:42px !important; top:82px !important;}
+}
+@media (max-width: 1024px){
+  .nv-link__number,.nv-menu__index,.nv-preview__num{display:none !important;}
+  .nv-menu__links{align-items:flex-end !important;}
+  .nv-menu__link{justify-content:flex-end !important; text-align:right !important;}
+  .nv-menu__name{font-family:'Manrope','DM Sans',sans-serif !important; font-size:clamp(24px, 7vw, 34px) !important; font-weight:500 !important; letter-spacing:0 !important;}
+  .nv-menu__footer{align-items:flex-end !important; text-align:right !important;}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
